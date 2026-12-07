@@ -19,7 +19,7 @@ def calcular_precio_final(categoria, precio_base, categoria_objetivo, umbral, de
     return precio_base
 
 
-print("=== REPORTE DE PRECIOS DEL MENÚ ===")
+print(" REPORTE DE PRECIOS DEL MENÚ ")
 for producto in menu:
     precio_final = calcular_precio_final(producto[1], producto[2], categoria_objetivo, umbral, descuento)
     print("Producto:", producto[0], "| Precio base:", producto[2], "| Precio final:", precio_final)
